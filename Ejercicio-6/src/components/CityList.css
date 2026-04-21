@@ -1,0 +1,124 @@
+.city-list-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.city-list-card {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.city-list-card h2 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.cities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.city-card-link {
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.city-card-link:hover {
+  transform: translateY(-3px);
+}
+
+.city-card {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: all 0.3s ease;
+  border: 1px solid #e0e0e0;
+  cursor: pointer;
+}
+
+.city-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.city-icon {
+  font-size: 2.5rem;
+}
+
+.city-info {
+  flex: 1;
+}
+
+.city-name {
+  color: #333;
+  font-size: 1.2rem;
+  margin-bottom: 0.25rem;
+}
+
+.city-country {
+  color: #667eea;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.city-stats {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.city-stats span {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.info-note {
+  background: #e3f2fd;
+  border-left: 4px solid #2196f3;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.info-note p {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.info-note code {
+  background: #fff;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  color: #e74c3c;
+  font-family: monospace;
+}
+
+@media (max-width: 768px) {
+  .cities-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .city-list-card {
+    padding: 1rem;
+  }
+}

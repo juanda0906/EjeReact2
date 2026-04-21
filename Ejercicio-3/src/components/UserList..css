@@ -1,0 +1,75 @@
+.user-list-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.user-list-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.users-table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.table-header, .table-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 1.5fr 120px 120px;
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.table-header {
+  background: #667eea;
+  color: white;
+  font-weight: bold;
+  border-bottom: none;
+}
+
+.table-row:hover {
+  background: #f9f9f9;
+}
+
+.user-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.role-administrador {
+  background: #ff4757;
+  color: white;
+}
+
+.role-moderador {
+  background: #ffa502;
+  color: white;
+}
+
+.role-usuario {
+  background: #1e90ff;
+  color: white;
+}
+
+.view-link {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.view-link:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}

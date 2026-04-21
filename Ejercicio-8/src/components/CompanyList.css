@@ -1,0 +1,122 @@
+.company-list-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.company-list-card {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.company-list-card h2 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.companies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.company-card-link {
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.company-card-link:hover {
+  transform: translateY(-3px);
+}
+
+.company-card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: all 0.3s ease;
+  border: 1px solid #e0e0e0;
+  cursor: pointer;
+}
+
+.company-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.company-icon {
+  font-size: 2.5rem;
+}
+
+.company-info {
+  flex: 1;
+}
+
+.company-name {
+  color: #333;
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.company-sector {
+  color: #667eea;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.company-stats {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.company-stats span {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.arrow-icon {
+  color: #667eea;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.stats-info {
+  text-align: center;
+  padding-top: 1.5rem;
+  border-top: 2px solid #f0f0f0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.stats-info p {
+  margin: 0.25rem 0;
+}
+
+@media (max-width: 768px) {
+  .companies-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .company-list-card {
+    padding: 1rem;
+  }
+}
